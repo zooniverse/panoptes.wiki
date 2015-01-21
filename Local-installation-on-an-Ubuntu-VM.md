@@ -1,3 +1,5 @@
+[Original version with thanks to twhyntie](https://github.com/twhyntie/Panoptes/wiki/Local-installation-on-an-Ubuntu-VM)
+
 ##Introduction
 This guide will take you through installing and running [Panoptes](https://github.com/zooniverse/Panoptes) on a small (~20 GB) Ubuntu-based Virtual Machine (VM). We have used a **Xubuntu 14.04** guest VM running on a Windows 7 [VirtualBox](https://www.virtualbox.org/) host (a typical configuration in schools).
 
