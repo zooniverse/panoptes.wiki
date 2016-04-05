@@ -19,3 +19,13 @@ It was quite difficult to get Panoptes working under El Capitan
   1. (steps from https://github.com/cowboyd/therubyracer/issues/359#issuecomment-121931643 )
 1. `$ gem install therubyracer`
 1. `$ bundle install`
+1. Install `docker`
+  1. `$ brew cask install virtualbox`
+  1. Follow setup directions for docker here: https://docs.docker.com/engine/installation/mac/
+1. Start docker image
+  1. Launch `docker Quickstart Terminal`
+  1. `$ docker-machine start default`
+  1. `$ docker-machine env`
+  1. `$ docker run postgres`
+1. `$ rake db:migrate`
+  1. Currently this is failing to connect :/
