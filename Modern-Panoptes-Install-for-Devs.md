@@ -4,7 +4,7 @@ It was quite difficult to get Panoptes working under El Capitan
 1. Set up `rbenv` for ruby versioning
   1. Install rbenv `$ brew install rbenv`
   1. Add rbenv to your `.bash_profile` by inserting the line `eval "$(rbenv init -)"`
-  1. Use rbenv to install Rails 2.3 `$ rbenv install 2.3.0`
+  1. Use rbenv to install Ruby 2.3 `$ rbenv install 2.3.0`
   1. Update rbenv versions info `$ rbenv rehash`
   1. Restart your terminal
 1. Tell rbenv to use rails 2.3 for panoptes by running `$ echo "ruby-2.3.0" > .ruby-version`
