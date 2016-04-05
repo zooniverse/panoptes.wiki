@@ -15,5 +15,6 @@ It was quite difficult to get Panoptes working under El Capitan
   1. `$ brew install v8-315`
   1. `$ brew link --force v8-315`
   1. `$ gem install libv8 -- --with-system-v8`
+  1. (steps from https://github.com/cowboyd/therubyracer/issues/359#issuecomment-121931643 )
 1. `$ gem install therubyracer`
 1. `$ bundle install`
