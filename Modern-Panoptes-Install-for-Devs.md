@@ -26,6 +26,7 @@ It was quite difficult to get Panoptes working under El Capitan
   1. Launch `docker Quickstart Terminal`
   1. `$ docker-machine start default`
   1. `$ docker-machine env`
+  1. `$ docker-compose build`
   1. `$ docker-compose up`
 1. `$ rake db:migrate`
   1. Currently this is failing to connect :/
