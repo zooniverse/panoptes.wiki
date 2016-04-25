@@ -4,7 +4,7 @@ This guide will help you set up a local development and testing environment so y
 Contributions to Panoptes must be tested and must not break existing tests. In order to run specs, Panoptes will need a Postgres database running locally. Libraries and adapters need to be installed and configured so that they can talk.
 
   0. Run `bundle install`
-  0. Install the Postgres client libraries. On OSX, the simplest way is to use [Homebrew[(brew.sh)]]: `brew install postgresql`. On Ubuntu/Debian, `apt-get install libpq-dev`.
+  0. Install the Postgres client libraries. On OSX, the simplest way is to use [Homebrew](brew.sh): `brew install postgresql`. On Ubuntu/Debian, `apt-get install libpq-dev`.
   0. A Docker container is used to host Postgres. If you used `docker-compose up` and the rest of the Panoptes Docker containers are running, it will use the existing Postgres container. If they're not, or if you only need the database (for specs or testing), you can run `docker-compose -f docker-compose-db.yml up` instead.
   0. Determine the container's IP with `docker-machine ip default` and update the test section of database.yml to include your Docker IP as the host and to use the database "panoptes_test"
   0. Create the “panoptes_test” database with `RAILS_ENV=test bin/rake db:setup`
