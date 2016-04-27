@@ -1,7 +1,9 @@
 This guide will help you set up a local development and testing environment so you can begin contributing to Panoptes. Before beginning here, you should have followed the instructions to get Panoptes running locally (see the README for details).
 
 ## Helpful Hints
-Panoptes tries to keep its controllers lean by keeping its business logic in 'operations'. Operations are subclasses of `ActiveInteraction::Base` provided by [ActiveInteraction](https://github.com/orgsync/active_interaction). Becoming familiar with that gem's DSL will be useful.
+* Panoptes tries to keep its controllers lean by keeping its business logic in 'operations'. Operations are subclasses of `ActiveInteraction::Base` provided by [ActiveInteraction](https://github.com/orgsync/active_interaction). Becoming familiar with that gem's DSL will be useful.
+
+* Panoptes uses a fork of [Restpack Serializer](https://github.com/edpaget/restpack_serializer) to package to be sent as JSON via the API. Specific implementations are located in /serializers.
 
 ## Running Specs
 Contributions to Panoptes must be tested and must not break existing tests. In order to run specs, Panoptes will need a Postgres database running locally. Libraries and adapters need to be installed and configured so that they can talk.
