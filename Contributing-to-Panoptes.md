@@ -13,4 +13,4 @@ Contributions to Panoptes must be tested and must not break existing tests. In o
   0. A Docker container is used to host Postgres. If you used `docker-compose up` and the rest of the Panoptes Docker containers are running, it will use the existing Postgres container. If they're not, or if you only need the database (for specs or testing), you can run `docker-compose -f docker-compose-db.yml up` instead.
   0. Determine the container's IP with `docker-machine ip default` and update the test section of database.yml to include your Docker IP as the host and to use the database "panoptes_test"
   0. Create the “panoptes_test” database with `RAILS_ENV=test bin/rake db:setup`
-  0. The specs will now run with `bundle exec spec`. The whole suite can take a while to run, so you can limit the number run at once by specifying a file or string (-e) or with the ":focus" tag.
+  0. The specs will now run with `bundle exec rspec`. The whole suite can take a while to run, so you can limit the number run at once by specifying a file or string (-e) or with the ":focus" tag.
