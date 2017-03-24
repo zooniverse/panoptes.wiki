@@ -19,7 +19,10 @@ When disabled, requests to Subjects#create will result in a 503 error.
 When enabled, after a classification is saved, the lifecycle job is queued into sidekiq and processed later (see lib/classification_lifecycle.rb). When disabled, this action is performed immediately, causing the request to take longer but preventing a race condition that may result in serving user completed subjects
 
 ### skip_subject_selection_context (OFF)
-When enabled, the following is omitted from returned subjects: retired, already_seen, finished_workflow, favorite. When disabled, nothing is skipped the selection context is included in all serialized subjects. 
+When enabled, the following is omitted from returned subjects: `retired`, `already_seen`, `finished_workflow`, `favorite`. When disabled, nothing is skipped the selection context is included in all serialized subjects. 
+
+### skip_favorites_finder
+When disabled, removes only `favorite` from the subject selection context and therefore all serialized subjects.
 
 ### disable_lifecycle_worker (OFF)
 When enabled, the RequeueClassificationsWorker jobs is NOT performed. 
