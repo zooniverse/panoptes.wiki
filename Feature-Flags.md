@@ -1,4 +1,4 @@
-Panoptes uses [Flipper](https://github.com/jnunemaker/flipper) to set up and toggle feature flags on the live staging and production servers. This is a list of active features that can be flipped including their default state.
+Panoptes uses [Flipper](https://github.com/jnunemaker/flipper) to set up and toggle feature flags on the live staging and production servers. This is a list of active features that can be flipped including their default state. Go to https://panoptes.zooniverse.org/flipper to enable or disable one of these flags.
 
 ### cellect, designator (ON)
 When disabled, Panoptes will not use the disabled service for subject selection.
