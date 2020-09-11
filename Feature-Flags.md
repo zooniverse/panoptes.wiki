@@ -35,3 +35,6 @@ When enabled, allows the SubjectRemovalWorker job to be performed by sidekiq whe
 
 ### upp_activity_count_cache (ON)
 When enabled, lookups for user project preferences are done using Rails.cache. 
+
+### classification_serializer_data_from_replica (ON)
+When enabled, classification get requests for `/, /gold_standard, /incomplete, /project` paths will be read from the replica database instead of the primary. This avoids serving these possibly expensive query operations from our primary write database, especially as the classification data is static and not changing.
